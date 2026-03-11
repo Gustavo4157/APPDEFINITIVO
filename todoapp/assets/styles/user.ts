@@ -3,86 +3,101 @@ import { StyleSheet } from "react-native";
 
 export const createUserStyles = (colors: ColorScheme) => {
   const styles = StyleSheet.create({
-  container: {
+   container: {
     flex: 1,
-    backgroundColor: "#ddd",
-    margin: 16,
-    borderRadius: 20,
-    overflow: "hidden"
-  },
-
-  header: {
-    height: 140,
-    backgroundColor: "#a8a4d6"
-  },
-
-  avatarContainer: {
+    backgroundColor: "#e5e5e5",
     alignItems: "center",
-    marginTop: -40
+    paddingTop: 40,
+    paddingHorizontal: 20,
+  },
+
+  title: {
+    fontSize: 20,
+    color: "#555",
+    alignSelf: "flex-start",
+    marginBottom: 10,
   },
 
   avatar: {
-    width: 80,
-    height: 80,
-    borderRadius: 40,
-    backgroundColor: "#ff7b7b",
-    borderWidth: 4,
-    borderColor: "#000"
+    width: 120,
+    height: 120,
+    borderRadius: 60,
+    backgroundColor: "#f26522",
+    alignItems: "center",
+    justifyContent: "center",
+    marginVertical: 10,
   },
 
-  content: {
-    padding: 20,
-    alignItems: "center"
+  avatarText: {
+    color: "#fff",
+    fontSize: 50,
+    fontWeight: "bold",
   },
 
-  lineLarge: {
-    width: "80%",
-    height: 8,
-    backgroundColor: "#000",
-    marginTop: 10
+  badge: {
+    backgroundColor: "#ddd",
+    paddingHorizontal: 12,
+    paddingVertical: 4,
+    borderRadius: 8,
+    marginBottom: 20,
   },
 
-  lineSmall: {
-    width: "50%",
-    height: 8,
-    backgroundColor: "#000",
-    marginTop: 10,
-    marginBottom: 20
+  badgeText: {
+    fontSize: 12,
+    color: "#555",
   },
 
-  row: {
-    flexDirection: "row",
-    gap: 15,
-    marginBottom: 15
+  infoBox: {
+    width: "100%",
+    borderTopWidth: 1,
+    borderBottomWidth: 1,
+    borderColor: "#ccc",
+    paddingVertical: 15,
+    marginBottom: 20,
+    alignItems: "center",
+  },
+
+  infoTitle: {
+    fontSize: 14,
+    color: "#666",
+    marginBottom: 5,
+  },
+
+  infoText: {
+    fontSize: 16,
+    color: "#444",
+  },
+
+  email: {
+    fontSize: 14,
+    color: "#777",
   },
 
   button: {
-    width: 140,
-    height: 40,
-    borderRadius: 20
-  },
-
-  infoRow: {
-    flexDirection: "row",
+    width: "100%",
+    padding: 14,
+    borderRadius: 4,
     alignItems: "center",
-    width: "80%",
-    marginTop: 10
+    marginBottom: 10,
   },
 
-  dot: {
-    width: 12,
-    height: 12,
-    borderRadius: 6,
-    backgroundColor: "#000",
-    marginRight: 10
+  passwordBtn: {
+    backgroundColor: "#22a67a",
   },
 
-  lineMedium: {
-    flex: 1,
-    height: 6,
-    backgroundColor: "#000"
-  } 
-})
+  blockBtn: {
+    backgroundColor: "#ff8c3a",
+  },
+
+  removeBtn: {
+    backgroundColor: "#e85c5c",
+  },
+
+  buttonText: {
+    color: "#fff",
+    fontWeight: "bold",
+  },
+});
 return styles 
 
 }
